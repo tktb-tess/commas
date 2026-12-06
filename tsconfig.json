@@ -3,6 +3,10 @@
   "compilerOptions": {
     "noUncheckedIndexedAccess": true,
     "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true
   },
   "include": [".astro/types.d.ts", "**/*"],
   "exclude": ["dist"]

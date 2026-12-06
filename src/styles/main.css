@@ -1,3 +1,5 @@
+@layer properties, theme, base, components, utilities;
+@import 'https://api.tktb-tess.dev/fonts/Inter/font-face.css';
 @import 'tailwindcss';
 
 @font-face {
@@ -13,17 +15,8 @@
 }
 
 @theme {
-  --font-sans:
-    'Inter-Variable', 'Arial', 'Helvetica Neue', 'noto-sans-jp',
-    'BIZ UDPGothic', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans',
-    'Noto Sans Canadian Aboriginal', 'Noto Sans Runic', sans-serif, 'Segoe UI';
-  --font-title:
-    'Inter-Variable', 'Arial', 'Helvetica Neue', 'noto-for-title',
-    'Noto Sans JP', sans-serif, 'Segoe UI';
-  --font-serif:
-    'Charis-Web', 'Times New Roman', 'Noto Serif JP', 'Noto Serif CJK JP',
-    'BIZ UDPMincho', 'Hiragino Mincho ProN', 'Hiragino Serif', serif, 'Segoe UI';
-  --font-ipa: var(--font-serif);
+  --font-sans: 'inter-variable', 'noto-sans-jp', sans-serif;
+  --font-title: 'inter-variable', 'noto-for-title', 'Noto Sans JP', sans-serif;
 
   --color-vivid-5: oklch(5% 0.0352 263.14);
   --color-vivid-10: oklch(10% 0.0689 264.19);
@@ -68,8 +61,8 @@
   --default-font-feature-settings:
     'calt', 'cv01', 'cv05', 'cv08', 'cv10', 'cv07', 'ss03';
 
-  --features-tnum:
-    var(--default-font-feature-settings), 'tnum'; /* tabular-figures */
+  --features-tnum: var(--default-font-feature-settings), 'tnum';
+  /* tabular-figures */
 
   --spacing-paragraph: 0.75rem;
   --spacing-heading: 2.75rem;
@@ -148,7 +141,7 @@
   }
 
   @supports (word-break: auto-phrase) {
-    @media (width >= 40rem) {
+    @media (width >=40rem) {
       [lang^='ja'] {
         word-break: auto-phrase;
         text-align: justify;
