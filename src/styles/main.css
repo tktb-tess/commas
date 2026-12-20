@@ -58,8 +58,7 @@
   --default-transition-timing-function: cubic-bezier(0.25, 0, 0.1, 1);
 
   /* contextual-alt, alt-1, l-with-tail, I-with-serif, G-with-spur, alt-eszet, round-quotes-commas */
-  --default-font-feature-settings:
-    'calt', 'cv01', 'cv05', 'cv08', 'cv10', 'cv07', 'ss03';
+  --default-font-feature-settings: 'calt', 'cv01', 'cv05', 'cv08', 'cv10', 'cv07', 'ss03';
 
   --features-tnum: var(--default-font-feature-settings), 'tnum';
   /* tabular-figures */
@@ -86,10 +85,7 @@
     minmax(min(calc(var(--spacing) * --value(integer)), 100%), 1fr)
   );
 
-  grid-template-columns: repeat(
-    auto-fill,
-    minmax(min(--value([*]), 100%), 1fr)
-  );
+  grid-template-columns: repeat(auto-fill, minmax(min(--value([*]), 100%), 1fr));
 }
 
 @utility cols-auto-fit-* {
@@ -141,7 +137,7 @@
   }
 
   @supports (word-break: auto-phrase) {
-    @media (width >=40rem) {
+    @media (width >= 40rem) {
       [lang^='ja'] {
         word-break: auto-phrase;
         text-align: justify;
@@ -250,12 +246,7 @@
       @apply border-be border-border;
     }
 
-    :where(
-      &
-        > :is(thead, tbody)
-        > tr
-        > :is(td, th):is(:not(:first-child), .need-border)
-    ) {
+    :where(& > :is(thead, tbody) > tr > :is(td, th):is(:not(:first-child), .need-border)) {
       @apply border-s border-border;
     }
 

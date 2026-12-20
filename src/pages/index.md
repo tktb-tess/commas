@@ -44,12 +44,12 @@ type Content = RationalComma | IrrationalComma;
 interface Metadata {
   lastUpdate: string; // 最終アップデート日時 (UTC, ISO 8601 形式)
   numberOf: number; // コンマの総数
-};
+}
 
 interface CommaData {
   metadata: Metadata;
   commas: Content[];
-};
+}
 ```
 
 ### example
@@ -69,11 +69,7 @@ interface CommaData {
 {
   "id": "g4ICI4IDBIIFIA",
   "commaType": "rational",
-  "name": [
-    "Syntonic comma",
-    "Didymus comma",
-    "meantone comma"
-  ],
+  "name": ["Syntonic comma", "Didymus comma", "meantone comma"],
   "colorName": ["Gu", "g1"],
   "monzo": [
     [2, -4],
@@ -82,4 +78,3 @@ interface CommaData {
   ]
 }
 ```
-
