@@ -1,6 +1,6 @@
 ---
-import '../styles/main.css';
-import Loads from '../components/Loads.astro';
+import '$/styles/main.css';
+import Loads from '$/components/Loads.astro';
 import type { MarkdownLayoutProps } from 'astro';
 
 type Props = MarkdownLayoutProps<{
@@ -11,27 +11,25 @@ const { frontmatter } = Astro.props;
 ---
 
 <!doctype html>
-<html lang='ja'>
+<html lang="ja">
   <head>
-    <meta charset='utf-8' />
-    <meta name='viewport' content='width=device-width,initial-scale=1' />
-    <meta name='generator' content={Astro.generator} />
-    <meta name='color-scheme' content='light dark' />
-    <link href='/favicon.ico' type='icon' />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="color-scheme" content="light dark" />
+    <link href="/favicon.ico" type="icon" />
     <Loads />
     <title>{frontmatter.title}</title>
   </head>
   <body>
     <header>
-      <h1 id='title'>
-        {frontmatter.title}
-      </h1>
+      <h1 id="title">{frontmatter.title}</h1>
     </header>
     <main>
-      <p class='__back-link'>
-        <a href='/.'>戻る</a>
+      <p class="__back-link">
+        <a href="/.">戻る</a>
       </p>
-      <div class='__md-root'>
+      <div class="__md-root">
         <slot />
       </div>
     </main>
@@ -39,7 +37,7 @@ const { frontmatter } = Astro.props;
 </html>
 
 <style lang="postcss">
-  @reference '../styles/main.css';
+  @reference '$/styles/main.css';
 
   @layer components {
     body {

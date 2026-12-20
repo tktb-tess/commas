@@ -6,8 +6,11 @@
     "verbatimModuleSyntax": true,
     "isolatedModules": true,
     "noUnusedLocals": true,
-    "noUnusedParameters": true
+    "noUnusedParameters": true,
+    "checkJs": true,
+    "paths": {
+      "$/*": ["./src/*"]
+    }
   },
-  "include": [".astro/types.d.ts", "**/*"],
-  "exclude": ["dist"]
+  "include": ["src", "mod", "*.config.ts", "*.config.mjs"]
 }

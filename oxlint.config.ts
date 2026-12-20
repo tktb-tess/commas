@@ -1,3 +1,5 @@
-import {defineConfig} from 'oxlint';
+import { defineConfig } from 'oxlint';
 
-export default defineConfig({});
+export default defineConfig({
+  options: { typeAware: true, typeCheck: true },
+});
